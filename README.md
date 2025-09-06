@@ -130,5 +130,5 @@ Admin dashboard to manage users, handle reports, ban spammers, and moderate cont
 
 ## 👨‍🎓 Built By
 
-**[SK Sharhaan Naim]** – Third-year CSE undergrad at NITK  
-Passionate about building practical platforms, low-level design, and competitive programming.
+**[Raazdeep Roy]** – Third-year CSE undergrad at NITK  
+Passionate about building and developing softwares.
